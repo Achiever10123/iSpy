@@ -1,0 +1,8 @@
+.env
+.git
+projects
+.venv
+.agents
+.claude
+__pycache__
+*.zip
